@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford</title>
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/form.css" rel="stylesheet">
+    <script src="js/form.js"></script>
+</head>
+
+<body>
+    <header>
+        <div>
+            <img src="img/logo-ford-256.png" width="150" class="logo" />
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="lancamento.html">Lançamento</a>
+                </li>
+                <li>
+                    <a href="contato.html">Contato</a>
+                </li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <div class="forms">
+            <div>
+                <img src="img/xls 2.2 diesel.jpg">
+            </div>
+
+            <div>
+
+                <h2 class="titulo">Sobre Você</h2>
+                <form onsubmit="Post(this, event);">
+
+                    <input id="nomeid" type="text" name="nome" placeholder="NOME*" class="fordform" required>
+                    <input id="emailid" type="text" name="email" placeholder="E-MAIL*" class="fordform" required>
+                    <input id="telefoneid" type="text" name="telefone" placeholder="TELEFONE*" class="fordform" required>
+            
+                    
+                    <select id="motivoid" name="motivo" class="fordform" required>
+                        <option value="" disabled selected>TIPO DE CONTATO</option>
+                        <option value="elogio">ELOGIO</option>
+                        <option value="reclamacao">RECLAMAÇÃO</option>
+                        <option value="solicitacao">SOLICITAÇÃO</option>
+                    </select>
+
+                    <textarea id="mensagemid" name="mensagem" required placeholder="MENSAGEM*" class="fordform"></textarea>
+
+                    <!-- TEXTO SPRINT 6 LGPD -->
+                    <p class="privacy-text">Os dados serão mantidos em nossa base de dados, só enquanto for desejado por você. A qualquer momento, será possível editar ou remover tais dados.
+                        <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">
+                            Termos e condições.
+                        </a>
+                    </p>
+                    
+                    <!-- CHECKBOX SPRINT 6 LGPD -->
+                    <div class="checkbox-container">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="concordo" id="concordoid" value="sim" required 
+                            onchange="toggleButtonState(this)";>
+                            <span>Sim. Li e concordo com os Termos e Condições.</span>
+                        </label>
+                        
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="notificacoes"  id="notificacaois" value="sim">
+                            <span>Sim. Também quero receber descontos e novidades.</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" id="botaoenviarid" disabled>Enviar</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <nav id="social">
+            <ul>
+                <li><span class="redesociais">Redes Sociais</span></li>
+                <li>
+                    <a href="https://www.facebook.com/FordBrasil/?locale=pt_BR" target="_blank" title="Facebook">
+                        <img src="img/facebook-50.png">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/fordbrasil" target="_blank" title="YouTube">
+                        <img src="img/youtube-squared-50.png">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/fordbrasil/" target="_blank" title="Instagram">
+                        <img src="img/instagram-logo-50.png">
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div>
+            <img src="img/ford-96.png" width="70" />
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    height: 100vh;         
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column; 
+}
+
+html {
+    height: 100%;
+}
+
+header {
+    background: #FFFFFF;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 10px;
+    padding: 10px;
+    flex-shrink: 0; 
+}
+
+main {
+    flex: 1 1 auto;
+    min-height: 0;         
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+/*  Container do carrossel  */
+.carousel-container {
+    position: relative;
+    width: 100%;
+    flex: 0 0 auto;        
+    max-height: 65vh;      
+    height: auto;
+    margin: 0 auto;
+}
+
+div#carousel {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all .3s ease-in-out;
+    max-height: 100%;
+}
+
+
+div#carousel img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;   /* mantém proporção sem cortar */
+    display: block;
+    margin: 0 auto;
+    max-height: 65vh; 
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(131, 127, 127, 0.5);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+    z-index: 10;
+}
+.carousel-btn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+.prev {
+    left: 10px;
+}
+.next {
+    right: 10px;
+}
+
+div#carousel-title a {
+    text-decoration: none;
+}
+div#carousel-title {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+footer {
+    background: #1B357E;
+    padding: 20px;
+    flex-shrink: 0;      
+    margin-top: auto;     
+}
+
+header ul {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+ul {
+    display: inline-block;
+}
+header div {
+    display: inline;
+    vertical-align: middle;
+}
+header nav {
+    display: inline-block;
+    vertical-align: middle;
+    width: 80vw;
+}
+header nav a {
+    color: #1351d8;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 900;
+    margin-left: 14px;
+    margin-right: 14px;
+}
+header nav a:hover {
+    color: #1b357e;
+    text-decoration: none;
+    font-weight: 900;
+}
+nav li {
+    display: inline;
+    list-style: none;
+}
+nav#social {
+    display: inline;
+    width: 80%;
+}
+nav#social ul img {
+    width: 28px;
+}
+span.redesociais {
+    color: #ffffff;
+    vertical-align: super;
+}
+footer div {
+    display: inline;
+    float: right;
+    margin-right: 40px;
+}
+button:hover {
+    background: #1b357e;
+}
+button {
+    background: #1351d8;
+    color: #fff;
+    border: 0px;
+    border-radius: 10px;
+}
+
+/*  GARANTIR QUE O LAYOUT OCUPE 100% DA ALTURA  */
+body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    height: 100vh;          /* altura exata da janela */
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Main deve ocupar todo espaço restante, mas sem forçar barra de rolagem */
+main {
+    flex: 1 1 auto;
+    min-height: 0;          
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;       /* permite rolagem APENAS se o conteúdo interno ultrapassar */
+}
+
+/* Ajuste do vídeo para não ultrapassar */
+.section-video iframe {
+    max-height: 40vh;       /* garantia adicional */
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+
+/* Redução de margens para ganhar espaço vertical */
+.section-video p {
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+ul.modelcars {
+    margin-bottom: 15px;    
+}
+
+/* Mantém os três cards lado a lado, mas permite que encolham em telas muito baixas */
+ul.modelcars li {
+    width: 280px;           /* ligeiramente menor que 300px para dar folga */
+    vertical-align: top;
+}
+
+img.photocar {
+    width: 100%;   
+    max-width: 250px;
+    height: auto;
+}
+
+/* Botão de comparar – sem espaçamento excessivo */
+main > div:last-child {
+    padding-bottom: 10px;
+}
